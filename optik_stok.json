@@ -1,0 +1,37 @@
+{
+    "1": {
+        "urun_id": "1",
+        "ad": "Ray-Ban Wayfarer Classic",
+        "fiyat": 4500.0,
+        "stok": 16,
+        "garanti_tarihi": "2026-12-31"
+    },
+    "2": {
+        "urun_id": "2",
+        "ad": "Oakley Flak 2.0 XL",
+        "fiyat": 3200.0,
+        "stok": 15,
+        "garanti_tarihi": "2025-06-30"
+    },
+    "3": {
+        "urun_id": "3",
+        "ad": "Gucci Cat Eye Gold",
+        "fiyat": 12500.0,
+        "stok": 3,
+        "garanti_tarihi": "2027-03-15"
+    },
+    "4": {
+        "urun_id": "4",
+        "ad": "CALİSSA",
+        "fiyat": 7000.0,
+        "stok": 50,
+        "garanti_tarihi": "2026-17-23"
+    },
+    "5": {
+        "urun_id": "5",
+        "ad": "Rayban reverse",
+        "fiyat": 5600.0,
+        "stok": 6,
+        "garanti_tarihi": "2026-1231"
+    }
+}
